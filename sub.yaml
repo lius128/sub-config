@@ -11,7 +11,6 @@ proxies:
     port: 30443
     uuid: cb9237a1-7057-409f-abd0-0825a1b148ec
     network: tcp
-    udp: true
     tls: true
     flow: xtls-rprx-vision
     servername: www.microsoft.com
@@ -19,6 +18,7 @@ proxies:
     reality-opts:
       public-key: eC8npghbdmr9npt-nmB_X6lEJT_YEq3VyWuysqAH83g
       short-id: ffed27149f4038be
+      show: false
 
 proxy-groups:
   - name: PROXY
