@@ -1,0 +1,32 @@
+# Reality-Tokyo 链式订阅
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: warning
+
+proxies:
+  - name: Reality-Tokyo
+    type: vless
+    server: 18.179.128.212
+    port: 30443
+    uuid: cb9237a1-7057-409f-abd0-0825a1b148ec
+    network: tcp
+    udp: true
+    tls: true
+    flow: xtls-rprx-vision
+    encryption: ""
+    servername: www.microsoft.com
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: eC8npghbdmr9npt-nmB_X6lEJT_YEq3VyWuysqAH83g
+      short-id: ffed27149f4038be
+
+proxy-groups:
+  - name: PROXY
+    type: select
+    proxies:
+      - Reality-Tokyo
+
+rules:
+  - MATCH,PROXY
+
