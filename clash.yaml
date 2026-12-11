@@ -14,9 +14,8 @@ proxies:
     udp: true
     tls: true
     flow: xtls-rprx-vision
-    encryption: ""
     servername: www.microsoft.com
-    client-fingerprint: chrome
+    fingerprint: chrome
     reality-opts:
       public-key: eC8npghbdmr9npt-nmB_X6lEJT_YEq3VyWuysqAH83g
       short-id: ffed27149f4038be
@@ -29,4 +28,3 @@ proxy-groups:
 
 rules:
   - MATCH,PROXY
-
